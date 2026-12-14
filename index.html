@@ -1,0 +1,94 @@
+<!-- Sebastian Grafenstein-Kinzel, 10/18 -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Portfolio
+    </title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <h1>Coding Portfolio</h1>
+    <h2>Final Project</h2>
+    <image src="Home.png" class="img"></image><br>
+    <a href="https://gouber9.github.io/Final/" target="_blank"><p>Final Project</p></a>
+    <p>For my programming class our final project was to create an interactive website about a certain topic the topic
+        that I chose was Affordable Education. The site the I created was a build upon a previous assignment that we did
+        earlier in the semester. What it is, is a multipage demonstration that showed how to create a website from a
+        single html file without having to create more than one. How this works is very intuitive every page is
+        connected to each corresponding button with their own id on the nav bar at the top. In JavaScript a for loop
+        will match each button press to the corresponding id and toggle each “pages” class from class = “page” to class
+        =
+        “page active”. What active does is in CSS each there are two elements for a page .page and .page.active in .page
+        there is all of the appropriate styling to make the page look nice except display:none; when “page active” is
+        toggled CSS is changed to display:flex;.</p>
+    <p>The JavaScript code for the page toggling is here:</p>
+    <image src="ex4.png"></image>
+    <p>The CSS code is here:</p>
+    <image src="ex5.png"></image>
+    <p>My own interactivity comes in on page two and page three what I did here is first have a block of text appear
+        whenever a big, confused face is press and a little multiple choice answer quiz at the bottom of the page. On
+        the
+        third page all I did is add a little button at the bottom of the page that whenever it is pressed a block of
+        text appears. How all my own interactivity works is that in JavaScript I would do is basically the same idea on
+        how each page toggles on and off but not for the entire page but my own little interactable areas. How I did
+        that code wise is everything that I want hidden then toggled on to be shown I created class = “int” (shorthand
+        for interactivity) that would have display: none; in CSS and then display: flex; whenever the class is toggled
+        to “int show”.</p>
+    <image src="ex1.png" class="img"></image>
+    <p>In this image you can see the the confused face that the user would click on revealing the missing block of text
+    </p>
+    <image src="ex2.png" class="img"></image>
+    <p>In this image you can see the block of text that is reaveled after clicking on the face and the multi choice at
+        the bottom of the page. At the very bottom I added a second navigation bar so that you can go to the next page
+        when you are done with this page.</p>
+    <p>Here is the JavaScript to the code for all of my own interactivity:</p>
+    <image src="ex6.png"></image>
+    <p>I made each element that I wanted interactivity to have a id and then I would use that to toggle the
+        interactivity.</p>
+    <p>Here is the CSS code for my int class:</p>
+    <image src="ex7.png"></image>
+
+    <h2>Processing Research</h2>
+    <p>I really liked working with processing and I also really liked doing this assignment. What I liked about this
+        assignment was that it was the very first thing that I created on my own with a template every line of code is
+        written by me and that is something that I feel proud about. especially whenever it turned out the way that I
+        wanted to even after spending probably too much time on and trying to overcomplicate how it was going to work.
+        What I did for this assignment is that wherever you click it will start drawing a circle and wherever you move
+        your mouse the distance from where you clicked and released is the radius of the circle. Trying to figure this
+        out on my own I learned a lot about how the mouse function work in processing and especially how its position is
+        stored in processing.</p>
+    <image src="ex8.png" class="img"></image>
+
+    <h2>jQuery (hide/show)</h2>
+    <p>What I liked about the jQuery is how easy it is to figure out, and I know that is the point of jQuery so that you
+        do not have to spend as much time manually coding in JavaScript to allow you to spend more time designing a
+        webpage. After manually coding all the interactivity in the final project I would say it made that a little
+        easier because I kind of already knew about some of the functions that were available to me because of working
+        with jQuery. Besides that, I still liked figuring it out and seeing all the possibilities you can do with
+        jQuery, and I also liked making the webpage a little goofy that was a lot of fun.</p>
+    <image src="ex9.png" class="img"></image>
+    <h2>Composition Creator</h2>
+    <p>The Composition Creator assignment was my favorite processing assignment to do be because it was the very first
+        thing that I did in process. I had a lot of fun creating Usagi and changing all his feature around to make him
+        look nice. I felt like this was a very fun way to be introduced in the world of coding at first it was just
+        Usagi’s face and then later I added functions like the background changing and his eyes changing color depending
+        on the position of the mouse.</p>
+    <image src="ex10.png" class="img"></image>
+    <h2>Rubber Duck Guessing Game</h2>
+    <p>
+        This is the Rubber Duck Game we created in class. It is a guessing game and how it works is that the player
+        guesses a number between one and twenty-one and then the page will tell me if I guess correctly or in correctly.
+        The page also displays the correct number of ducks but instead of ducks I changed them to the UFC might mouse.
+        How the code works is that you put your number into the typing box the script will check to see if your number
+        is correct and if it is the text displayed will say you won but it you lost it will say that you did not win.
+    </p>
+    <image src="ex11.png" class="img"></image>
+</body>
+
+</html>
