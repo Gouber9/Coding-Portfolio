@@ -1,6 +1,7 @@
 body {
     flex-direction: row;
     background-color: #f7f3f3;
+    padding: 20px;
 }
 
 h1 {
